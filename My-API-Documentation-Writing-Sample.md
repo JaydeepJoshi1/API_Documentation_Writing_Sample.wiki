@@ -4,16 +4,16 @@ This is the technical writing portfolio of Jaydeep Joshi
 
 ## Introduction 
 
-What is Stripe; What's this API all about; use this API for ... finance management of online stores...
+- What is Stripe; What's this API all about; use this API for ... finance management of online stores...
 
 ## How to connect to the stripe API
 
-Use this link to connect the stripe API =>  https://api.stripe.com BASE URL.
+- Use this link to connect the stripe API =>  https://api.stripe.com BASE URL.
 To get full access, Register your account on stripe.com 
 
 ## How to Authenticate to the stripe API
 
-go there... do that ... obtain the API key.
+- Go there... do that ... obtain the API key.
 Stripe API supports the following types of Authentication:
 Bearer token...
 Give an Example how it may look like:
@@ -21,8 +21,8 @@ Give an Example how it may look like:
 
 ## Requests and Responses of the Stripe API
 
-What are the request you can use?
-What can you expect as a response?
+- What are the request you can use?
+- What can you expect as a response?
 
 ## Functionality 
 
@@ -33,5 +33,8 @@ As a Developer using this stripe API you can:
 
 ..............................................................................................................................................
 
+### Balance 
+
+- You can use the balance request to find out the available amount in credit card. 
  
 
