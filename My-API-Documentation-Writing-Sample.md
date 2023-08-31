@@ -24,6 +24,11 @@ Give an Example how it may look like:
 - What are the request you can use?
 - What can you expect as a response?
 
+200 OK
+
+400 Bad Request...
+
+
 ## Functionality 
 
 What can one do using the Stripe API?
@@ -43,6 +48,8 @@ As a Developer using this stripe API you can:
 End-point for this operation: 
 
 `{{baseUrl}}/v1/balance`
+
+#### Response
 
 Responses will return standard codes.
 
@@ -70,5 +77,7 @@ Response Code `200: OK `
     ]
 }`
 
+#### Parameteres: 
 
+`Parameter1` - This is when you should use it; type; Optional/Mandatory; do we have prefixed values; enter an example... 
 
