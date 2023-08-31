@@ -31,10 +31,12 @@ What can one do using the Stripe API?
 As a Developer using this stripe API you can: 
 - Check the balance on a credit card
 
-..............................................................................................................................................
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Balance 
 
 - You can use the balance request to find out the available amount in credit card. 
+
+Get operation is possible for only this request
  
 
