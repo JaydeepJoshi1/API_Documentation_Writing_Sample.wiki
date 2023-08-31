@@ -29,7 +29,8 @@ Give an Example how it may look like:
 What can one do using the Stripe API?
 
 As a Developer using this stripe API you can: 
-- Check the balance on a credit card
+- Check the balance on a credit card 
+
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -37,6 +38,37 @@ As a Developer using this stripe API you can:
 
 - You can use the balance request to find out the available amount in credit card. 
 
-Get operation is possible for only this request
- 
+`Get` operation is possible for only this request!
+
+End-point for this operation: 
+
+`{{baseUrl}}/v1/balance`
+
+Responses will return standard codes.
+
+Response Code `200: OK `
+
+`"object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "inr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "inr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
+
+
 
